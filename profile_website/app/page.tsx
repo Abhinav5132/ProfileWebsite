@@ -2,6 +2,7 @@ import { redirect } from "next/navigation";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger, SplitText } from "gsap/all";
+import './styles/title.css'
 
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
 
@@ -11,28 +12,16 @@ export default function page(){
 
 export function Titlebar() {
   return (
-    <div className=" flex flex-row bg-tertiary max-h-16 items-center 
-    justify-between z-1000 fixed top-0 right-0 left-0 topDiv">
-      <div className="flex flex-row">
-        <div className="p-4">
-          Go to all projects 
-        </div>
-
-        <div className="p-4">
-          Go to Blogs
-        </div>
+    <div className="Title_bar_container">
+      <div className="Title_bar_logo">
+        AM
       </div>
-      
-      <div className="flex flex-row">
-        <div className=" p-4 flex flex-row">
-        links to my socials
-        </div>
-
-        <div className="flex pl-6 pr-6 bg-secondary top-0 bottom-0 left-0 items-center">
-          Hire me
-        </div>
+      <div className="Title_bar_links">
+        <div className="Title_bar_link">Projects</div>
+        <div className="Title_bar_link">Blog</div>
+        <div className="Title_bar_link">About</div>
+        <div className="Title_bar_hire">Hire Me</div>
       </div>
-      
     </div>
   );
 }

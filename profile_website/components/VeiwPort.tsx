@@ -10,7 +10,8 @@ export default function VeiwPort() {
 
     useEffect(() => {
         const mount = mountRef.current!;
-        const renderer = new THREE.WebGLRenderer({antialias: true});
+        const renderer = new THREE.WebGLRenderer({antialias: true, alpha:true});
+        renderer.setClearColor(0x000000, 0);
         const w = mount.clientWidth;
         const h = mount.clientHeight;
         renderer.setSize(w, h);
@@ -51,21 +52,21 @@ export default function VeiwPort() {
             mouse.current.y = (ev.clientY / window.innerHeight) * 2 - 1;
         };
 
-        const loader = new THREE.TextureLoader();
-        const texture = loader.load(
+        /*const loader = new THREE.TextureLoader();
+        const BacKgroundTexture = loader.load(
             'tears_of_steel_bridge.jpg',
             () => {
-            texture.mapping = THREE.EquirectangularReflectionMapping;
-            texture.colorSpace = THREE.SRGBColorSpace;
-            scene.background = texture;
+            BacKgroundTexture.mapping = THREE.EquirectangularReflectionMapping;
+            BacKgroundTexture.colorSpace = THREE.SRGBColorSpace;
+            scene.background = BacKgroundTexture;
             });
-
+        */
         let animId: number;
         const animate = () => {
             animId = requestAnimationFrame(animate);
 
-            smoothMouse.current.x += (mouse.current.x - smoothMouse.current.x) * 0.03;
-            smoothMouse.current.y += (mouse.current.y - smoothMouse.current.y) * 0.03;
+            smoothMouse.current.x += (mouse.current.x - smoothMouse.current.x) * 0.05;
+            smoothMouse.current.y += (mouse.current.y - smoothMouse.current.y) * 0.05;
             camera.position.x = -Math.sin(smoothMouse.current.x * 0.5) * 2;
             camera.position.y = -smoothMouse.current.y * 0.5;
             camera.lookAt(0, 0, 0);
@@ -84,7 +85,9 @@ export default function VeiwPort() {
 
     }, []);
 
-    return <div ref={mountRef} className="w-full h-full"></div>
+    return <div ref={mountRef} className="w-full h-full" style={{
+        background:"radial-gradient(ellipse at center, #1a2a6c 15%, #0a0a1a 100%)"
+    }}></div>
 
-
+    
 }

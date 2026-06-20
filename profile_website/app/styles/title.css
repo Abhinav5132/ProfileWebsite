@@ -1,0 +1,56 @@
+
+.Title_bar_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    border-bottom: 0.5px solid rgba(255, 255, 255, 0.14);
+    z-index: 10;
+    padding: 12px 36px;
+}
+
+.Title_bar_logo{
+    font-size: 1.2em;
+    font-family: var(--label-font);
+    letter-spacing: 0.05em;
+    color: var(--secondary);
+}
+
+.Title_bar_logo:hover{
+    cursor: pointer;
+}
+
+.Title_bar_links{
+    display: flex;
+    flex-direction: row;
+    gap: 28px;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.1em
+}
+
+.Title_bar_link{
+    font-family: var(--label-font);
+    color: var(--muted-white);
+    font-size: 12px;
+}
+
+.Title_bar_link:hover{
+    cursor: pointer;
+    color: var(--white);
+}
+
+.Title_bar_hire{
+    background-color: var(--secondary);
+    color: var(--background);
+    padding: 8px 18px;
+    font-family: var(--label-font);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    border-radius: 2px;
+}
+
+.Title_bar_hire:hover{
+    cursor: pointer;
+}

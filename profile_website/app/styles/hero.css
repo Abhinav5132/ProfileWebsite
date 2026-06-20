@@ -1,0 +1,68 @@
+.Hero_section{
+    display: flex;
+    flex-direction: column;
+    padding: 120px 80px 120px 80px;
+    justify-content: center;
+}
+
+.Hero_name{
+    font-family: var(--label-font);
+    font-size: 52px; 
+    font-weight: 300; 
+    line-height: 1.05; 
+    letter-spacing: -0.05em;
+    margin-bottom: 6px;
+}
+
+.Hero_name strong{
+    font-weight: 500;
+}
+
+.Job_title{
+    opacity: 65%;
+}
+
+.Hero_description{
+    max-width: 340px;
+    line-height: 1.5;
+    font-size: 15px;
+    font-weight: 300;
+    margin-bottom: 36px;
+}
+
+.Hero_buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-bottom: 36px;
+}
+
+.Hero_links{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    color: rgba(232, 230, 223, 0.467);
+}
+
+.Hero_button{
+    width: 120px;
+    height: 45px;
+    border-radius: 0%;
+    border: none;
+    font-size: 15px;
+}
+
+.Hero_button:hover{
+    cursor: pointer;
+
+}
+
+.Hero_primary{
+    background-color: var(--secondary);
+
+}
+.Hero_ghost{
+    background: transparent; 
+    border: 0.5px solid rgba(232,230,223,0.3);
+    color: rgba(232,230,223,0.3);
+}
